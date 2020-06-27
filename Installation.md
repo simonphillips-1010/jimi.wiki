@@ -56,8 +56,8 @@ nano settings.json
         "buffer" : 1000
     },
     "mongodb": {
-        "hosts" : ["**<HOST>:<PORT>**"],
-        "db" : "**<DBNAME>**",
+        "hosts" : ["<HOST>:<PORT>"],
+        "db" : "<DBNAME>",
         "username" : null,
         "password" : null
     },
