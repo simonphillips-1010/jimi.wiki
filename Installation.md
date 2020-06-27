@@ -18,9 +18,10 @@ cd jimi
 pip install -r requirements.txt
 ```
 
-4. Make a log directory
+4. Make a log and plugins directory 
 ```
 mkdir log
+mkdir plugins
 ```
 
 5. Make a data directory
