@@ -121,9 +121,6 @@ nano settings.json
             "minSpecial" : 0
         }
     },
-    "humio" : {
-
-    }
 }
 ```
 
