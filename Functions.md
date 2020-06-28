@@ -61,3 +61,42 @@ Check if date is between given dates:
 Check if time is between given time:
 
 `timeBetween(<startDateStr>, <endDateStr>, <dateStr=None>)`
+
+## Maths
+
+Sum the provided values
+
+`sum(*args)'
+
+Get the length of a given variable:
+
+`length(<var>)`
+
+## Network
+
+Is a given IP within a given cidr
+
+`cidr(<address>, <addressRange>)`
+
+Get DNS from a give IP:
+
+`reverseDNS(<IPv4Address>)`
+
+## String
+
+Is a string within a string:
+
+`contains(<string>, <contents>)`
+
+Split a string but a substring:
+
+`split(<string>, <spliton>, <position>)`
+
+Count the number of occurrences of a given substring within the given string:
+
+`strCount(<string>, <searchString>)`
+
+Make a string by joining a list:
+
+`join(<stringList>, <by=None>)`
+
