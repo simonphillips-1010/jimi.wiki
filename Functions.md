@@ -31,3 +31,33 @@ Convert a string to python dictionary:
 Convert a python dictionary into a string:
 
 `fromJson(<dict>)`
+
+## Date and Time
+
+Get the current time as epoch:
+
+`now(<milliseconds=False>)`
+
+Get the current day:
+
+`day()`
+
+Get the current year:
+
+`year()`
+
+Get the current month:
+
+`month()`
+
+Get the current dateTime by format
+
+`dt(<format="%d-%m-%Y">)`
+
+Check if date is between given dates:
+
+`dateBetween(<startDateStr>, <endDateStr>, <dateStr=None>)`
+
+Check if time is between given time:
+
+`timeBetween(<startDateStr>, <endDateStr>, <dateStr=None>)`
