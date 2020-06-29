@@ -29,6 +29,8 @@ Logic links support True, False, Return code and/or logic. To use a return code 
 ## Logic
 All action objects within jimiflows support logic that is evaluated before an action is executed.
 
+![Screenshot](examples/screenshots/screenshot5.png)
+
 The following example checks if the event dictionary set by the trigger has an ip key and it is equal to 127.0.0.1
 
 `if data[event][ip] == "127.0.0.1"`
@@ -43,6 +45,8 @@ Jimi preforms automatic type casting on variables before he attempts to use them
 
 ## Variables 
 Every object within a jimiFlow permits variable setting after it has run. 
+
+![Screenshot](examples/screenshots/screenshot4.png)
 
 The following example will set a variable called ip to the current value of the dictionary data[event][ip] set by the trigger starting the jimiflow
 
