@@ -50,7 +50,9 @@ nano settings.json
 ```
 {
     "system" : {
-        "systemID" : 0
+        "systemID" : 0,
+        "accessAddress" : "<jim_core HOST>",
+        "accessPort" : <jim_core PORT>
     },
     "debug" : {
         "level" : -1,
