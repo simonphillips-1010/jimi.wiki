@@ -8,7 +8,7 @@ check function returned data structure
 
 self.result["events"] - list of dictionaries containing the individual event data to be passed over a flow
 
-self.result["data"]["pluginName"] - Other data that you want to be accessible over a flow 
+self.result["plugin"]["pluginName"] - Other data that you want to be accessible over a flow 
 
 # **Actions**
 
