@@ -2,7 +2,9 @@
 ## Prerequisites
 * docker
 
-1. Download and run the latest images:
+## Image deployment
+
+Download and run the latest images:
 
 `docker run -d -v /home/ubuntu/jimi/db:/data/db --name jimi_db mongo:latest`
 
