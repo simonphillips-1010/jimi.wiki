@@ -13,7 +13,7 @@
 
 View the logs of jimi_core to see the generated password:
 
-docker logs jimi_core
+`docker logs jimi_core`
 
 
 Within your browser navigate to 
