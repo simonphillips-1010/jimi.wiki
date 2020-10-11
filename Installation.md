@@ -12,6 +12,19 @@ Create a plugin directory
 
 `mkdir plugins`
 
+To install recommended plugins run:
+```
+git clone https://github.com/z1pti3/jimiPlugin-subflow.git plugins/subflow
+git clone https://github.com/z1pti3/jimiPlugin-humio.git plugins/humio
+git clone https://github.com/z1pti3/jimiPlugin-script.git plugins/script
+git clone https://github.com/z1pti3/jimiPlugin-event.git plugins/event
+git clone https://github.com/z1pti3/jimiPlugin-occurrence.git plugins/occurrence
+git clone https://github.com/z1pti3/jimiPlugin-testFire.git plugins/testFire
+git clone https://github.com/z1pti3/jimiPlugin-email.git jimi/plugins/email
+git clone https://github.com/z1pti3/jimiPlugin-remote.git plugins/remote
+git clone https://github.com/z1pti3/jimiPlugin-api.git plugins/api
+```
+
 Create a db directory
 
 `mkdir db`
@@ -27,7 +40,6 @@ openssl rsa -in private.pem -outform PEM -pubout -out sessionPub.pem
 openssl rsa -in private.pem -out sessionPriv.pem -outform PEM
 rm private.pem
 ```
-
 
 Download and run the latest images within a new network:
 
