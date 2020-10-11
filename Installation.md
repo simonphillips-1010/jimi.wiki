@@ -4,13 +4,32 @@
 
 ## Image deployment
 
+Create a data directory
+
+`mkdir data`
+
+Create a db directory
+
+`mkdir db`
+
+Within the data directory the settings.json which can be downloaded from:
+
+https://raw.githubusercontent.com/z1pti3/jimi-docker/master/data/settings.json
+
+Also within the directory create the public and private keys:
+ ```
+openssl genrsa -des3 -out private.pem 2048
+openssl rsa -in private.pem -outform PEM -pubout -out sessionPub.pem
+openssl rsa -in private.pem -out sessionPriv.pem -outform PEM
+rm private.pem
+```
+
+
 Download and run the latest images:
 
-`docker run -d -v /home/ubuntu/jimi/db:/data/db --name jimi_db mongo:latest`
-
-`docker run -it -d -v /home/ubuntu/jimi/data:/jimi/data --name jimi_core z1pti3/jimi_core:amd64`
-
-`docker run -it -d -p 5002:5002 -v /home/ubuntu/jimi/data:/jimi/data --name jimi_web z1pti3/jimi_web:amd64`
+```docker run -d -v /home/ubuntu/jimi/db:/data/db --name jimi_db mongo:latest
+docker run -it -d -v /home/ubuntu/jimi/data:/jimi/data --name jimi_core z1pti3/jimi_core:amd64
+docker run -it -d -p 5002:5002 -v /home/ubuntu/jimi/data:/jimi/data --name jimi_web z1pti3/jimi_web:amd64```
 
 
 View the logs of jimi_core to see the generated password:
